@@ -1,0 +1,119 @@
+// -*- mode: jsonc -*-
+{
+    // "layer": "top", // Waybar at top layer
+    "position": "bottom", // Waybar position (top|bottom|left|right)
+    "height": 30, // Waybar height (to be removed for auto height)
+    "spacing": 0, // Gaps between modules (4px)
+    "margin-top" : 0,
+    "margin-bottom": 0,
+    "margin-left" : 0,
+    "margin-right" : 0,
+    "modules-left": [
+             ],
+    "modules-center": [
+    "custom/power",
+    "custom/spacer",
+    "custom/wifi",
+    "custom/spacer",
+    "custom/bluetooth",
+    "custom/spacer",
+    "custom/cpu",
+    "custom/spacer",
+    "custom/ram",
+    "custom/spacer",
+    "custom/volume",
+    "custom/spacer",
+    "custom/clock",
+    "custom/spacer",
+    "custom/battery"
+    ],
+    "modules-right": [
+    ],
+
+    "custom/power": {
+    "tooltip": false,
+    "format": "{}",
+    "exec":"python3 /home/ranger/ranger097_nixos_dotfiles/python/waybar_switcher/waybar_buttons.py power status",
+    "on-click":"python3 /home/ranger/ranger097_nixos_dotfiles/python/waybar_switcher/waybar_buttons.py power toggle",
+    "return-type": "json",
+    "signal": 1,
+    "interval": 1
+    },
+
+    "custom/wifi": {
+    "tooltip": false,
+    "format": "{}",
+    "return-type": "json",
+    "exec": "python /home/ranger/ranger097_nixos_dotfiles/python/waybar_switcher/waybar_buttons.py wifi status",
+    "on-click": "python /home/ranger/ranger097_nixos_dotfiles/python/waybar_switcher/waybar_buttons.py wifi toggle",
+    "signal": 2,
+    "interval": 1
+    },
+     
+    "custom/bluetooth": {
+    "tooltip": false,
+    "format": "{}",
+    "exec":"python3 /home/ranger/ranger097_nixos_dotfiles/python/waybar_switcher/waybar_buttons.py blueman status",
+    "on-click":"python3 /home/ranger/ranger097_nixos_dotfiles/python/waybar_switcher/waybar_buttons.py blueman toggle",
+    "return-type": "json",
+    "signal": 3,
+    "interval": 1
+    },
+
+    "custom/cpu": {
+    "tooltip": false,
+    "format": "{}",
+    "exec":"python3 /home/ranger/ranger097_nixos_dotfiles/python/waybar_switcher/waybar_buttons.py cpu status",
+    "on-click":"python3 /home/ranger/ranger097_nixos_dotfiles/python/waybar_switcher/waybar_buttons.py cpu toggle",
+    "return-type": "json",
+    "signal": 4,
+    "interval": 1
+    },
+
+    "custom/ram": {
+    "tooltip": false,
+    "format": "{}",
+    "exec":"python3 /home/ranger/ranger097_nixos_dotfiles/python/waybar_switcher/waybar_buttons.py ram status",
+    "on-click":"python3 /home/ranger/ranger097_nixos_dotfiles/python/waybar_switcher/waybar_buttons.py ram toggle",
+    "return-type": "json",
+    "signal": 5,
+    "interval": 1
+    },
+
+
+    "custom/volume": {
+    "tooltip": false,
+    "format": "{}",
+    "exec":"python3 /home/ranger/ranger097_nixos_dotfiles/python/waybar_switcher/waybar_buttons.py volume status",
+    "on-click":"python3 /home/ranger/ranger097_nixos_dotfiles/python/waybar_switcher/waybar_buttons.py volume toggle",
+    "return-type": "json",
+    "signal": 6,
+    "interval": 1
+    },
+
+    "custom/clock": {
+    "tooltip": false,
+    "format": "{}",
+    "exec":"python3 /home/ranger/ranger097_nixos_dotfiles/python/waybar_switcher/waybar_buttons.py clock status",
+    "on-click":"python3 /home/ranger/ranger097_nixos_dotfiles/python/waybar_switcher/waybar_buttons.py clock toggle",
+    "return-type": "json",
+    "signal": 7,
+    "interval": 1
+    },
+
+    "custom/battery": {
+    "tooltip": false,
+    "format": "{}",
+    "exec":"python3 /home/ranger/ranger097_nixos_dotfiles/python/waybar_switcher/waybar_buttons.py battery status",
+    "on-click":"python3 /home/ranger/ranger097_nixos_dotfiles/python/waybar_switcher/waybar_buttons.py battery toggle",
+    "return-type": "json",
+    "signal": 8,
+    "interval": 1
+    },
+
+"custom/spacer": {
+"tooltip": false,
+"format": " "
+},
+
+}
