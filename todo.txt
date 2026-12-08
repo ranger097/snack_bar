@@ -50,6 +50,26 @@ and more so, not running.
 
 prompt user which modules they would 
 like to include in their custom bar
+build the custom bar and set it. 
+
+bar should open as intended upon autostart of just running the script.
+
+we will build a cli in python with curses to prompt the user and where the user can interface with the bar.
+
+we will package the app to be used on nixos repos and arch user repo. we will have a github with the dependencies list so other users can install and use the application or edit the source code to their preferences. 
+
+
+#todo (for now)
+//make all custom widgets
+//divide widgets into their subcategories so we can make full waybar configs
+//make all bar styles for each category
+//determine structure and number of arguments in sysargv needed for orchestration
+//make state files
+//make curses logic to prompt user on which modules they would like
+//display custom modules in users custom chosen bar
+
+
+
 
 
 
