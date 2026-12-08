@@ -1,0 +1,61 @@
+bar styles:
+gamer
+programmer
+office (default)
+network
+security
+fruitsnacks custom
+ranger097 custom
+music
+
+
+custom modules:
+cpu
+gpu
+ram
+temperature
+battery life
+special phrase
+music
+shutdown
+notifications
+touch grass
+bluetooth
+drink water
+volume
+wifi
+tor connected
+secure boot active
+vpn connected
+wipe files
+last script run time
+rofi menu
+rofi calc
+favorites list
+clock
+date
+timer
+caffiene
+theme
+workspaces
+current app open
+airplane mode
+steam
+
+
+basic implementation:
+create a process
+keep state of which processes are currently running
+and more so, not running.
+
+prompt user which modules they would 
+like to include in their custom bar
+
+
+
+
+
+
+
+
+
