@@ -1,1 +1,59 @@
+<<<<<<< HEAD
 {"wifi": "inactive", "power": "inactive", "blueman": "inactive", "ram": "inactive", "cpu": "inactive", "volume": "inactive", "clock": "inactive", "battery": "inactive"}
+=======
+[
+  {
+    "wifi": {
+      "command" : "nm-connection-editor",
+      "is_clicked": "false"
+      "description" : "opens network manager applet",
+      "waybar_json" : {
+	 "custom/wifi": {
+	    "tooltip": false,
+	    "format": "{}",
+	    "return-type": "json",
+	    "exec": "python /home/ranger/ranger097_nixos_dotfiles/python/waybar_switcher/waybar_buttons.py wifi status",
+	    "on-click": "python /home/ranger/ranger097_nixos_dotfiles/python/waybar_switcher/waybar_buttons.py wifi toggle",
+	    "signal": 2,
+	    "interval": 1
+	}
+      }
+    }, 
+    "rofi_menu": "inactive",
+    "rofi_calc": "inactive",
+    "bluetooth": "inactive", 
+    "ram": "inactive", 
+    "cpu": "inactive", 
+    "volume": "inactive", 
+    "clock": "inactive", 
+    "battery": "inactive",
+    "nvidia":  "inactive",
+    "temperature": "inactive",
+    "battery": "inactive",
+    "phrase" : "inactive",
+    "music" : "inactive",
+    "shutdown_menu" : "inactive",
+    "notifications" : "inactive",
+    "touch_grass": "inactive",
+    "drink_water" : "inactive",
+    "tor_connected" : "inactive",
+    "secure_boot_active" : "inactive",
+    "vpn connected" : "inactive",
+    "clear_tmp_files" : "inactive",
+    "last_script_run_time" : "inactive",
+    "favorites_list" : "inactive",
+    "date": "inactive",
+    "timer": "inactive",
+    "caffiene" : "inactive",
+    "theme" : "inactive",
+    "workspaces_niri" : "inactive",
+    "workspaces_hyprland" : "inactive",
+    "current_focused_app" : "inactive",
+    "airplane_mode" : "inactive",
+    "steam" : "inactive",
+
+  }
+]
+
+
+>>>>>>> 3637c81e238d287734bf8cf82af67535d1b502fa
