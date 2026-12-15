@@ -1,0 +1,34 @@
+{
+       "position": "bottom",     
+       "height": 30,     
+       "spacing": 8,
+    
+    "modules-left": [
+      "hyprland/workspaces"
+    ],
+    
+    "modules-center": [
+      "clock",
+      "custom/current_app"
+    ],
+
+    "modules-right": [
+    ],
+
+
+    "hyprland/workspaces": {
+      "format": "{}"
+
+    },
+    "clock": {
+      "tooltip": false,
+      "format": "{:%I:%M}"
+    },
+    "custom/current_app": {
+      "tooltip": false,
+      "exec": "python3 /home/fruitsnacks/snack_bar/script/current_app.py",
+      "signal": 1,
+      "interval": 1
+    }
+
+}

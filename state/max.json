@@ -1,0 +1,32 @@
+{
+    
+    "position": "bottom", 
+    "height": 30, 
+    "spacing": 8, 
+    
+    "modules-left": [
+      "hyprland/workspaces"
+    ],
+    
+    "modules-center": [
+      "clock"
+    ],
+
+    "modules-right": [
+     "tray"
+    ],
+
+
+    "hyprland/workspaces": {
+      "format": "{}"
+
+    },
+    "clock": {
+      "tooltip": false,
+      "format": "{:%I:%M}"
+    },
+    "tray": {
+      
+    }
+
+}

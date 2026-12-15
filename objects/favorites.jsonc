@@ -1,0 +1,14 @@
+{
+  "discord": {
+    "name": "Discord",
+    "icon": " ",
+    "active": "true",
+    "path": "discord"
+  },
+  "steam": {
+    "name": "Steam",
+    "icon": " ",
+    "active": "true",
+    "path": "steam"
+  }
+}

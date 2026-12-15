@@ -1,0 +1,17 @@
+{
+  "icons": "true",
+  "font": {
+    "maple-mono": "true",
+    "victor-mono": "false",
+    "jetbrains-mono": "false",
+    "zed-mono": "false",
+    "iosevka": "false",
+    "geist-mono": "false",
+    "martian-mono": "false",
+    "adwaita-mono": "false",
+    "caskaydia-cove": "false",
+    "bigblue-terminal": "false",
+    "roboto-mono": "false",
+    "font_size": "8"
+  }
+}
