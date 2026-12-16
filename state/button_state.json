@@ -1,59 +1,5550 @@
-<<<<<<< HEAD
-{"wifi": "inactive", "power": "inactive", "blueman": "inactive", "ram": "inactive", "cpu": "inactive", "volume": "inactive", "clock": "inactive", "battery": "inactive"}
-=======
-[
-  {
-    "wifi": {
-      "command" : "nm-connection-editor",
-      "is_clicked": "false"
-      "description" : "opens network manager applet",
-      "waybar_json" : {
-	 "custom/wifi": {
-	    "tooltip": false,
-	    "format": "{}",
-	    "return-type": "json",
-	    "exec": "python /home/ranger/ranger097_nixos_dotfiles/python/waybar_switcher/waybar_buttons.py wifi status",
-	    "on-click": "python /home/ranger/ranger097_nixos_dotfiles/python/waybar_switcher/waybar_buttons.py wifi toggle",
-	    "signal": 2,
-	    "interval": 1
-	}
-      }
+{
+  "wifi": {
+      "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
     }, 
-    "rofi_menu": "inactive",
-    "rofi_calc": "inactive",
-    "bluetooth": "inactive", 
-    "ram": "inactive", 
-    "cpu": "inactive", 
-    "volume": "inactive", 
-    "clock": "inactive", 
-    "battery": "inactive",
-    "nvidia":  "inactive",
-    "temperature": "inactive",
-    "battery": "inactive",
-    "phrase" : "inactive",
-    "music" : "inactive",
-    "shutdown_menu" : "inactive",
-    "notifications" : "inactive",
-    "touch_grass": "inactive",
-    "drink_water" : "inactive",
-    "tor_connected" : "inactive",
-    "secure_boot_active" : "inactive",
-    "vpn connected" : "inactive",
-    "clear_tmp_files" : "inactive",
-    "last_script_run_time" : "inactive",
-    "favorites_list" : "inactive",
-    "date": "inactive",
-    "timer": "inactive",
-    "caffiene" : "inactive",
-    "theme" : "inactive",
-    "workspaces_niri" : "inactive",
-    "workspaces_hyprland" : "inactive",
-    "current_focused_app" : "inactive",
-    "airplane_mode" : "inactive",
-    "steam" : "inactive",
+    "rofi_menu": {
+	"documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+    }, 
+    "rofi_calc": {
+	"documentation" : {
+	   "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+    }, 
+    "bluetooth": {
+       "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+    }, 
+    "ram": {
+	"documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+    }, 
+    "cpu": {
+       "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+    }, 
+    "volume": {
+       "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+    },  
+    "clock": {
+       "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+}, 
+    "battery": {
+       "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+    }, 
+    "nvidia":  {
+       "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+  },
+    "temperature": {
+       "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+    },
+    "battery": {
+       "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+    },
+    "phrase" : {
+       "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+    },
+    "music" : {
+       "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+    },
+    "shutdown_menu" : {
+	"documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+    },
+    "notifications" : {
+      "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+    },
+    "touch_grass": {
+       "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+    },
+    "drink_water" : {
+       "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+    },
+    "tor_connected" : {
+	"documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+   },
+    "secure_boot_active" : {
+      "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+   },
+    "vpn connected" : {
+       "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+   },
+    "clear_tmp_files" : {
+       "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+  },
+    "last_script_run_time" : {
+       "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+   },
+    "favorites_list" : {
+       "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+    },
+    "date": {
+       "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+   },
+    "timer": {
+       "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+   },
+    "caffiene" : {
+       "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+    },
+    "theme" : {
+       "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+    },
+    "workspaces_niri" : {
+       "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+    },
+    "workspaces_hyprland" : {
+	"documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+    },
+    "current_focused_app" : {
+       "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+   },
+    "airplane_mode" : {
+       "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+    },
+    "steam" : {
+       "documentation" : {
+	  "title" : {
+	      "title_active" : "connected",
+	      "title_inactive" : "disconnected"
+	  },
+	  "heading" : "custom wifi module",
+	  "description" : "opens network manager applet",
+	  "attributes" : {
+	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "opens_app" : "nm-connection-editor"
+	  }
+	},
+	"toggles" : {
+	    "is_clicked": "false"
+	},
+	"config" : {
+	    "custom/wifi": {
+		"tooltip": false,
+		"format": "{}",
+		"return-type": "json",
+		"exec": "",
+		"on-click": "",
+		"signal": 2,
+		"interval": 1
+	      }
+	  },
+	"style" : {
+	    "id" : "custom-wifi",
+	    "office_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "programmer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "gamer_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "network_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "security_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "fruitsnacks_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "ranger097_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "music_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      },
+	    "custom_css" : {
+		"padding-top" : "6px;",
+		"padding-bottom" : "6px;",
+		"padding-left" : "15px;",
+		"padding-right" : "15px;",
+                "margin" : "0px 0px 0px 0px;",
+		"font-family" : "Maple Mono NF CN Regular;",
+		"font-size" : "15px;",
+		"font-weight" : "400;",
+		"color" : "@foreground;",
+		"border-radius": "100px;",
+		"margin-bottom": "0px;",
+		"margin-top" : "0px;",
+		"min-width" : "50px;"
+	      }
+	 }
+}
 
-  }
-]
+}
 
 
->>>>>>> 3637c81e238d287734bf8cf82af67535d1b502fa
+
