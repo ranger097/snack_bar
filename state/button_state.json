@@ -9,8 +9,8 @@
 	  "description" : "opens network manager applet",
 	  "attributes" : {
 	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
+	      "icons_alt_one" : ["󰣾 ", "󰣴 ", "󰣶 ", "󰣸 ", "󰣺 "],
+	      "icons_alt_two" : ["󰾆 ", "󰾅 ", "󰓅 "],
 	      "opens_app" : "nm-connection-editor"
 	  }
 	},
@@ -170,23 +170,23 @@
     "rofi_menu": {
 	"documentation" : {
 	  "title" : {
-	      "title_active" : "connected",
-	      "title_inactive" : "disconnected"
+	      "title_active" : "rofi",
+	      "title_inactive" : "close"
 	  },
-	  "heading" : "custom wifi module",
-	  "description" : "opens network manager applet",
+	  "heading" : "custom rofi module",
+	  "description" : "opens rofi drun menu",
 	  "attributes" : {
-	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "opens_app" : "nm-connection-editor"
+	      "icons_default" : ["󰕲 "],
+	      "icons_alt_one" : [" "],
+	      "icons_alt_two" : [" "],
+	      "opens_app" : "rofi --show drun"
 	  }
 	},
 	"toggles" : {
 	    "is_clicked": "false"
 	},
 	"config" : {
-	    "custom/wifi": {
+	    "custom/rofi": {
 		"tooltip": false,
 		"format": "{}",
 		"return-type": "json",
@@ -197,7 +197,7 @@
 	      }
 	  },
 	"style" : {
-	    "id" : "custom-wifi",
+	    "id" : "custom-rofi",
 	    "office_css" : {
 		"padding-top" : "6px;",
 		"padding-bottom" : "6px;",
@@ -338,23 +338,23 @@
     "rofi_calc": {
 	"documentation" : {
 	   "title" : {
-	      "title_active" : "connected",
-	      "title_inactive" : "disconnected"
+	      "title_active" : "calculator",
+	      "title_inactive" : "close"
 	  },
-	  "heading" : "custom wifi module",
-	  "description" : "opens network manager applet",
+	  "heading" : "custom rofi calculator module",
+	  "description" : "opens rofi calulator mode",
 	  "attributes" : {
-	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "opens_app" : "nm-connection-editor"
+	      "icons_default" : ["󰪚 "],
+	      "icons_alt_one" : [" "],
+	      "icons_alt_two" : [" "],
+	      "opens_app" : "rofi -show calc"
 	  }
 	},
 	"toggles" : {
 	    "is_clicked": "false"
 	},
 	"config" : {
-	    "custom/wifi": {
+	    "custom/rofi_calc": {
 		"tooltip": false,
 		"format": "{}",
 		"return-type": "json",
@@ -365,7 +365,7 @@
 	      }
 	  },
 	"style" : {
-	    "id" : "custom-wifi",
+	    "id" : "custom-rofi_calc",
 	    "office_css" : {
 		"padding-top" : "6px;",
 		"padding-bottom" : "6px;",
@@ -509,20 +509,20 @@
 	      "title_active" : "connected",
 	      "title_inactive" : "disconnected"
 	  },
-	  "heading" : "custom wifi module",
-	  "description" : "opens network manager applet",
+	  "heading" : "custom bluetooth module",
+	  "description" : "opens blueman manager applet",
 	  "attributes" : {
-	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "opens_app" : "nm-connection-editor"
+	      "icons_default" : ["󰂲 ", " ", "󰂱 "],
+	      "icons_alt_one" : ["󰤾 ", "󰤿 ", "󰥀 ", "󰥂 ", "󰥃 ", "󰥄 ", "󰥅 ", "󰥆 ", "󰥈 "],
+	      "icons_alt_two" : [" ", " ", " ", "󰌌 ", "󰓃 ", " ", " ", "󰢗 ", "󰚩 ", "󰖺 "],
+	      "opens_app" : "blueman-manager"
 	  }
 	},
 	"toggles" : {
 	    "is_clicked": "false"
 	},
 	"config" : {
-	    "custom/wifi": {
+	    "custom/bluetooth": {
 		"tooltip": false,
 		"format": "{}",
 		"return-type": "json",
@@ -533,7 +533,7 @@
 	      }
 	  },
 	"style" : {
-	    "id" : "custom-wifi",
+	    "id" : "custom-bluetooth",
 	    "office_css" : {
 		"padding-top" : "6px;",
 		"padding-bottom" : "6px;",
@@ -674,23 +674,23 @@
     "ram": {
 	"documentation" : {
 	  "title" : {
-	      "title_active" : "connected",
+	      "title_active" : "ram",
 	      "title_inactive" : "disconnected"
 	  },
-	  "heading" : "custom wifi module",
-	  "description" : "opens network manager applet",
+	  "heading" : "custom btop module",
+	  "description" : "opens btop tui in ghostty",
 	  "attributes" : {
-	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "opens_app" : "nm-connection-editor"
+	      "icons_default" : ["󰍛 "],
+	      "icons_alt_one" : ["󰾆 ", "󰾅 ", "󰓅 "],
+	      "icons_alt_two" : [" "],
+	      "opens_app" : "ghostty -e btop"
 	  }
 	},
 	"toggles" : {
 	    "is_clicked": "false"
 	},
 	"config" : {
-	    "custom/wifi": {
+	    "custom/ram": {
 		"tooltip": false,
 		"format": "{}",
 		"return-type": "json",
@@ -701,7 +701,7 @@
 	      }
 	  },
 	"style" : {
-	    "id" : "custom-wifi",
+	    "id" : "custom-ram",
 	    "office_css" : {
 		"padding-top" : "6px;",
 		"padding-bottom" : "6px;",
@@ -842,16 +842,16 @@
     "cpu": {
        "documentation" : {
 	  "title" : {
-	      "title_active" : "connected",
-	      "title_inactive" : "disconnected"
+	      "title_active" : "cpu",
+	      "title_inactive" : "close"
 	  },
-	  "heading" : "custom wifi module",
-	  "description" : "opens network manager applet",
+	  "heading" : "custom htop module",
+	  "description" : "opens htop in ghostty",
 	  "attributes" : {
-	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "opens_app" : "nm-connection-editor"
+	      "icons_default" : [" "],
+	      "icons_alt_one" : ["󰾆 ", "󰾅 ", "󰓅 "],
+	      "icons_alt_two" : ["󰻟 ", "󰻠 "],
+	      "opens_app" : "ghostty -e htop"
 	  }
 	},
 	"toggles" : {
@@ -869,7 +869,7 @@
 	      }
 	  },
 	"style" : {
-	    "id" : "custom-wifi",
+	    "id" : "custom-cpu",
 	    "office_css" : {
 		"padding-top" : "6px;",
 		"padding-bottom" : "6px;",
@@ -1010,23 +1010,23 @@
     "volume": {
        "documentation" : {
 	  "title" : {
-	      "title_active" : "connected",
-	      "title_inactive" : "disconnected"
+	      "title_active" : "{}",
+	      "title_inactive" : "close"
 	  },
-	  "heading" : "custom wifi module",
-	  "description" : "opens network manager applet",
+	  "heading" : "custom volume module",
+	  "description" : "opens pavucontrol applet",
 	  "attributes" : {
-	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "opens_app" : "nm-connection-editor"
+	      "icons_default" : [" ", " ", " ", " ", " "],
+	      "icons_alt_one" : ["󰝟 ", "󰖁 ", "󰕿 ", "󰖀 ", "󰕾 "],
+	      "icons_alt_two" : ["󱡑 ", "󱡒 ", "󱡐 ", "󱡏 "],
+	      "opens_app" : "pavucontrol"
 	  }
 	},
 	"toggles" : {
 	    "is_clicked": "false"
 	},
 	"config" : {
-	    "custom/wifi": {
+	    "custom/volume": {
 		"tooltip": false,
 		"format": "{}",
 		"return-type": "json",
@@ -1037,7 +1037,7 @@
 	      }
 	  },
 	"style" : {
-	    "id" : "custom-wifi",
+	    "id" : "custom-volume",
 	    "office_css" : {
 		"padding-top" : "6px;",
 		"padding-bottom" : "6px;",
@@ -1178,23 +1178,23 @@
     "clock": {
        "documentation" : {
 	  "title" : {
-	      "title_active" : "connected",
-	      "title_inactive" : "disconnected"
+	      "title_active" : "{}",
+	      "title_inactive" : "close"
 	  },
-	  "heading" : "custom wifi module",
-	  "description" : "opens network manager applet",
+	  "heading" : "custom clock module",
+	  "description" : "opens peaclock tui in ghostty",
 	  "attributes" : {
-	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "opens_app" : "nm-connection-editor"
+	"icons_default" : ["󱑊 ", "󱐿 ", "󱑀 ", "󱑁 ", "󱑂 ", "󱑃 ", "󱑄 ", "󱑅 ", "󱑆 ", "󱑇 ", "󱑈 ", "󱑉 "],
+	"icons_alt_one" : ["󱑖 ", "󱑋 ", "󱑌 ", "󱑍 ", "󱑎 ", "󱑏 ", "󱑐 ", "󱑑 ", "󱑒 ", "󱑓 ", "󱑔 ", "󱑕 "],
+	      "icons_alt_two" : [" ", " ", " ", " "],
+	      "opens_app" : "ghostty -e peaclock"
 	  }
 	},
 	"toggles" : {
 	    "is_clicked": "false"
 	},
 	"config" : {
-	    "custom/wifi": {
+	    "custom/clock": {
 		"tooltip": false,
 		"format": "{}",
 		"return-type": "json",
@@ -1205,7 +1205,7 @@
 	      }
 	  },
 	"style" : {
-	    "id" : "custom-wifi",
+	    "id" : "custom-clock",
 	    "office_css" : {
 		"padding-top" : "6px;",
 		"padding-bottom" : "6px;",
@@ -1346,23 +1346,23 @@
     "battery": {
        "documentation" : {
 	  "title" : {
-	      "title_active" : "connected",
-	      "title_inactive" : "disconnected"
+	      "title_active" : "{}",
+	      "title_inactive" : "close"
 	  },
-	  "heading" : "custom wifi module",
-	  "description" : "opens network manager applet",
+	  "heading" : "custom battery module",
+	  "description" : "{}",
 	  "attributes" : {
-	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "opens_app" : "nm-connection-editor"
+	      "icons_default" : [" ", " ", " ", " ", " "],
+	      "icons_alt_one" : ["󰁺 ", "󰁻 ", "󰁼 ", "󰁾 ", "󰁾 ", "󰁿 ", "󰂀 ", "󰂁 ", "󰂂 ", "󰁹 "],
+	      "icons_alt_two" : ["󰂎 ", "󱊡 ", "󱊢 ", "󱊣 "],
+	      "opens_app" : "{}"
 	  }
 	},
 	"toggles" : {
 	    "is_clicked": "false"
 	},
 	"config" : {
-	    "custom/wifi": {
+	    "custom/battery": {
 		"tooltip": false,
 		"format": "{}",
 		"return-type": "json",
@@ -1373,7 +1373,7 @@
 	      }
 	  },
 	"style" : {
-	    "id" : "custom-wifi",
+	    "id" : "custom-battery",
 	    "office_css" : {
 		"padding-top" : "6px;",
 		"padding-bottom" : "6px;",
@@ -1514,23 +1514,23 @@
     "nvidia":  {
        "documentation" : {
 	  "title" : {
-	      "title_active" : "connected",
-	      "title_inactive" : "disconnected"
+	      "title_active" : "{}",
+	      "title_inactive" : "close"
 	  },
-	  "heading" : "custom wifi module",
-	  "description" : "opens network manager applet",
+	  "heading" : "custom nvidia module",
+	  "description" : "opens nvidia manager",
 	  "attributes" : {
-	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "opens_app" : "nm-connection-editor"
+	      "icons_default" : ["󰠝 ", "󱑲 ", "󱑳 ", "󱑴 "],
+	      "icons_alt_one" : ["󰾆 ", "󰾅 ", "󰓅 "],
+	      "icons_alt_two" : ["󰰔 ", "󰰓 ", "󰰒 ", "󰬕 "],
+	      "opens_app" : "nvidia-settings"
 	  }
 	},
 	"toggles" : {
 	    "is_clicked": "false"
 	},
 	"config" : {
-	    "custom/wifi": {
+	    "custom/nvidia": {
 		"tooltip": false,
 		"format": "{}",
 		"return-type": "json",
@@ -1541,7 +1541,7 @@
 	      }
 	  },
 	"style" : {
-	    "id" : "custom-wifi",
+	    "id" : "custom-nvidia",
 	    "office_css" : {
 		"padding-top" : "6px;",
 		"padding-bottom" : "6px;",
@@ -1682,23 +1682,23 @@
     "temperature": {
        "documentation" : {
 	  "title" : {
-	      "title_active" : "connected",
-	      "title_inactive" : "disconnected"
+	      "title_active" : "{}",
+	      "title_inactive" : "close"
 	  },
-	  "heading" : "custom wifi module",
-	  "description" : "opens network manager applet",
+	  "heading" : "custom temperature module",
+	  "description" : "opens coolercontrol applet",
 	  "attributes" : {
-	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "opens_app" : "nm-connection-editor"
+	      "icons_default" : [" ", " ", " ", " ", " "],
+	      "icons_alt_one" : [" ", " ", " "],
+	      "icons_alt_two" : ["󱃃 ", "󰔏 ", "󱃂 "],
+	      "opens_app" : "coolercontrol"
 	  }
 	},
 	"toggles" : {
 	    "is_clicked": "false"
 	},
 	"config" : {
-	    "custom/wifi": {
+	    "custom/temperature": {
 		"tooltip": false,
 		"format": "{}",
 		"return-type": "json",
@@ -1709,175 +1709,7 @@
 	      }
 	  },
 	"style" : {
-	    "id" : "custom-wifi",
-	    "office_css" : {
-		"padding-top" : "6px;",
-		"padding-bottom" : "6px;",
-		"padding-left" : "15px;",
-		"padding-right" : "15px;",
-                "margin" : "0px 0px 0px 0px;",
-		"font-family" : "Maple Mono NF CN Regular;",
-		"font-size" : "15px;",
-		"font-weight" : "400;",
-		"color" : "@foreground;",
-		"border-radius": "100px;",
-		"margin-bottom": "0px;",
-		"margin-top" : "0px;",
-		"min-width" : "50px;"
-	      },
-	    "programmer_css" : {
-		"padding-top" : "6px;",
-		"padding-bottom" : "6px;",
-		"padding-left" : "15px;",
-		"padding-right" : "15px;",
-                "margin" : "0px 0px 0px 0px;",
-		"font-family" : "Maple Mono NF CN Regular;",
-		"font-size" : "15px;",
-		"font-weight" : "400;",
-		"color" : "@foreground;",
-		"border-radius": "100px;",
-		"margin-bottom": "0px;",
-		"margin-top" : "0px;",
-		"min-width" : "50px;"
-	      },
-	    "gamer_css" : {
-		"padding-top" : "6px;",
-		"padding-bottom" : "6px;",
-		"padding-left" : "15px;",
-		"padding-right" : "15px;",
-                "margin" : "0px 0px 0px 0px;",
-		"font-family" : "Maple Mono NF CN Regular;",
-		"font-size" : "15px;",
-		"font-weight" : "400;",
-		"color" : "@foreground;",
-		"border-radius": "100px;",
-		"margin-bottom": "0px;",
-		"margin-top" : "0px;",
-		"min-width" : "50px;"
-	      },
-	    "network_css" : {
-		"padding-top" : "6px;",
-		"padding-bottom" : "6px;",
-		"padding-left" : "15px;",
-		"padding-right" : "15px;",
-                "margin" : "0px 0px 0px 0px;",
-		"font-family" : "Maple Mono NF CN Regular;",
-		"font-size" : "15px;",
-		"font-weight" : "400;",
-		"color" : "@foreground;",
-		"border-radius": "100px;",
-		"margin-bottom": "0px;",
-		"margin-top" : "0px;",
-		"min-width" : "50px;"
-	      },
-	    "security_css" : {
-		"padding-top" : "6px;",
-		"padding-bottom" : "6px;",
-		"padding-left" : "15px;",
-		"padding-right" : "15px;",
-                "margin" : "0px 0px 0px 0px;",
-		"font-family" : "Maple Mono NF CN Regular;",
-		"font-size" : "15px;",
-		"font-weight" : "400;",
-		"color" : "@foreground;",
-		"border-radius": "100px;",
-		"margin-bottom": "0px;",
-		"margin-top" : "0px;",
-		"min-width" : "50px;"
-	      },
-	    "fruitsnacks_css" : {
-		"padding-top" : "6px;",
-		"padding-bottom" : "6px;",
-		"padding-left" : "15px;",
-		"padding-right" : "15px;",
-                "margin" : "0px 0px 0px 0px;",
-		"font-family" : "Maple Mono NF CN Regular;",
-		"font-size" : "15px;",
-		"font-weight" : "400;",
-		"color" : "@foreground;",
-		"border-radius": "100px;",
-		"margin-bottom": "0px;",
-		"margin-top" : "0px;",
-		"min-width" : "50px;"
-	      },
-	    "ranger097_css" : {
-		"padding-top" : "6px;",
-		"padding-bottom" : "6px;",
-		"padding-left" : "15px;",
-		"padding-right" : "15px;",
-                "margin" : "0px 0px 0px 0px;",
-		"font-family" : "Maple Mono NF CN Regular;",
-		"font-size" : "15px;",
-		"font-weight" : "400;",
-		"color" : "@foreground;",
-		"border-radius": "100px;",
-		"margin-bottom": "0px;",
-		"margin-top" : "0px;",
-		"min-width" : "50px;"
-	      },
-	    "music_css" : {
-		"padding-top" : "6px;",
-		"padding-bottom" : "6px;",
-		"padding-left" : "15px;",
-		"padding-right" : "15px;",
-                "margin" : "0px 0px 0px 0px;",
-		"font-family" : "Maple Mono NF CN Regular;",
-		"font-size" : "15px;",
-		"font-weight" : "400;",
-		"color" : "@foreground;",
-		"border-radius": "100px;",
-		"margin-bottom": "0px;",
-		"margin-top" : "0px;",
-		"min-width" : "50px;"
-	      },
-	    "custom_css" : {
-		"padding-top" : "6px;",
-		"padding-bottom" : "6px;",
-		"padding-left" : "15px;",
-		"padding-right" : "15px;",
-                "margin" : "0px 0px 0px 0px;",
-		"font-family" : "Maple Mono NF CN Regular;",
-		"font-size" : "15px;",
-		"font-weight" : "400;",
-		"color" : "@foreground;",
-		"border-radius": "100px;",
-		"margin-bottom": "0px;",
-		"margin-top" : "0px;",
-		"min-width" : "50px;"
-	      }
-	 }
-    },
-    "battery": {
-       "documentation" : {
-	  "title" : {
-	      "title_active" : "connected",
-	      "title_inactive" : "disconnected"
-	  },
-	  "heading" : "custom wifi module",
-	  "description" : "opens network manager applet",
-	  "attributes" : {
-	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "opens_app" : "nm-connection-editor"
-	  }
-	},
-	"toggles" : {
-	    "is_clicked": "false"
-	},
-	"config" : {
-	    "custom/wifi": {
-		"tooltip": false,
-		"format": "{}",
-		"return-type": "json",
-		"exec": "",
-		"on-click": "",
-		"signal": 2,
-		"interval": 1
-	      }
-	  },
-	"style" : {
-	    "id" : "custom-wifi",
+	    "id" : "custom-temperature",
 	    "office_css" : {
 		"padding-top" : "6px;",
 		"padding-bottom" : "6px;",
@@ -2018,23 +1850,23 @@
     "phrase" : {
        "documentation" : {
 	  "title" : {
-	      "title_active" : "connected",
-	      "title_inactive" : "disconnected"
+	      "title_active" : "{}",
+	      "title_inactive" : "close"
 	  },
-	  "heading" : "custom wifi module",
-	  "description" : "opens network manager applet",
+	  "heading" : "custom phrase module",
+	  "description" : "displays a custom phrase",
 	  "attributes" : {
-	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "opens_app" : "nm-connection-editor"
+	      "icons_default" : [" ", " "],
+	      "icons_alt_one" : ["󰝗 ", "󰉾 "],
+	      "icons_alt_two" : ["󱆧 ", "󱆨 "],
+	      "opens_app" : "{}"
 	  }
 	},
 	"toggles" : {
 	    "is_clicked": "false"
 	},
 	"config" : {
-	    "custom/wifi": {
+	    "custom/phrase": {
 		"tooltip": false,
 		"format": "{}",
 		"return-type": "json",
@@ -2045,7 +1877,7 @@
 	      }
 	  },
 	"style" : {
-	    "id" : "custom-wifi",
+	    "id" : "custom-phrase",
 	    "office_css" : {
 		"padding-top" : "6px;",
 		"padding-bottom" : "6px;",
@@ -2186,23 +2018,23 @@
     "music" : {
        "documentation" : {
 	  "title" : {
-	      "title_active" : "connected",
-	      "title_inactive" : "disconnected"
+	      "title_active" : "{}",
+	      "title_inactive" : "close"
 	  },
-	  "heading" : "custom wifi module",
-	  "description" : "opens network manager applet",
+	  "heading" : "custom music module",
+	  "description" : "displays currently playing music",
 	  "attributes" : {
-	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "opens_app" : "nm-connection-editor"
+	      "icons_default" : ["󰝛 ", " "],
+	      "icons_alt_one" : ["󰎊 ", "󰎈 "],
+	      "icons_alt_two" : [" ", " "," ", " "],
+	      "opens_app" : "{}"
 	  }
 	},
 	"toggles" : {
 	    "is_clicked": "false"
 	},
 	"config" : {
-	    "custom/wifi": {
+	    "custom/music": {
 		"tooltip": false,
 		"format": "{}",
 		"return-type": "json",
@@ -2213,7 +2045,7 @@
 	      }
 	  },
 	"style" : {
-	    "id" : "custom-wifi",
+	    "id" : "custom-music",
 	    "office_css" : {
 		"padding-top" : "6px;",
 		"padding-bottom" : "6px;",
@@ -2354,23 +2186,23 @@
     "shutdown_menu" : {
 	"documentation" : {
 	  "title" : {
-	      "title_active" : "connected",
-	      "title_inactive" : "disconnected"
+	      "title_active" : "{}",
+	      "title_inactive" : "close"
 	  },
-	  "heading" : "custom wifi module",
-	  "description" : "opens network manager applet",
+	  "heading" : "custom shutdown module",
+	  "description" : "opens wlogout menu",
 	  "attributes" : {
-	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "opens_app" : "nm-connection-editor"
+	      "icons_default" : [" "],
+	      "icons_alt_one" : ["󰤁 "],
+	      "icons_alt_two" : ["󰤄 "],
+	      "opens_app" : "wlogout"
 	  }
 	},
 	"toggles" : {
 	    "is_clicked": "false"
 	},
 	"config" : {
-	    "custom/wifi": {
+	    "custom/shutdown": {
 		"tooltip": false,
 		"format": "{}",
 		"return-type": "json",
@@ -2381,7 +2213,7 @@
 	      }
 	  },
 	"style" : {
-	    "id" : "custom-wifi",
+	    "id" : "custom-shutdown",
 	    "office_css" : {
 		"padding-top" : "6px;",
 		"padding-bottom" : "6px;",
@@ -2522,23 +2354,23 @@
     "notifications" : {
       "documentation" : {
 	  "title" : {
-	      "title_active" : "connected",
-	      "title_inactive" : "disconnected"
+	      "title_active" : "{}",
+	      "title_inactive" : "none"
 	  },
-	  "heading" : "custom wifi module",
-	  "description" : "opens network manager applet",
+	  "heading" : "custom notifications module",
+	  "description" : "displays system notifications using mako",
 	  "attributes" : {
-	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "opens_app" : "nm-connection-editor"
+	      "icons_default" : [" ", " "],
+	      "icons_alt_one" : ["󱙍 ", "󰍡 ", "󰍢 "],
+	      "icons_alt_two" : ["󰗖 ", "󰀨 "],
+	      "opens_app" : "{}"
 	  }
 	},
 	"toggles" : {
 	    "is_clicked": "false"
 	},
 	"config" : {
-	    "custom/wifi": {
+	    "custom/notifications": {
 		"tooltip": false,
 		"format": "{}",
 		"return-type": "json",
@@ -2549,7 +2381,7 @@
 	      }
 	  },
 	"style" : {
-	    "id" : "custom-wifi",
+	    "id" : "custom-notifications",
 	    "office_css" : {
 		"padding-top" : "6px;",
 		"padding-bottom" : "6px;",
@@ -2690,23 +2522,23 @@
     "touch_grass": {
        "documentation" : {
 	  "title" : {
-	      "title_active" : "connected",
-	      "title_inactive" : "disconnected"
+	      "title_active" : "touch grass",
+	      "title_inactive" : "touch grass again"
 	  },
-	  "heading" : "custom wifi module",
-	  "description" : "opens network manager applet",
+	  "heading" : "custom touch grass module",
+	  "description" : "display a timer so you know when to touch grass",
 	  "attributes" : {
-	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "opens_app" : "nm-connection-editor"
+	      "icons_default" : [" "],
+	      "icons_alt_one" : [" "],
+	      "icons_alt_two" : [" "],
+	      "opens_app" : "wlogout"
 	  }
 	},
 	"toggles" : {
 	    "is_clicked": "false"
 	},
 	"config" : {
-	    "custom/wifi": {
+	    "custom/touch_grass": {
 		"tooltip": false,
 		"format": "{}",
 		"return-type": "json",
@@ -2717,7 +2549,7 @@
 	      }
 	  },
 	"style" : {
-	    "id" : "custom-wifi",
+	    "id" : "custom-touch_grass",
 	    "office_css" : {
 		"padding-top" : "6px;",
 		"padding-bottom" : "6px;",
@@ -2861,20 +2693,20 @@
 	      "title_active" : "connected",
 	      "title_inactive" : "disconnected"
 	  },
-	  "heading" : "custom wifi module",
-	  "description" : "opens network manager applet",
+	  "heading" : "custom drink_water module",
+	  "description" : "displays timer to drink water",
 	  "attributes" : {
-	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "opens_app" : "nm-connection-editor"
+	      "icons_default" : ["󱔈 ", "󰸊 ", "󰖌 "],
+	      "icons_alt_one" : ["󱍽 ", "󱌏 ", "󰆪 "],
+	      "icons_alt_two" : [" ", " "],
+	      "opens_app" : "{}"
 	  }
 	},
 	"toggles" : {
 	    "is_clicked": "false"
 	},
 	"config" : {
-	    "custom/wifi": {
+	    "custom/drink_water": {
 		"tooltip": false,
 		"format": "{}",
 		"return-type": "json",
@@ -2885,7 +2717,7 @@
 	      }
 	  },
 	"style" : {
-	    "id" : "custom-wifi",
+	    "id" : "custom-drink_water",
 	    "office_css" : {
 		"padding-top" : "6px;",
 		"padding-bottom" : "6px;",
@@ -3029,20 +2861,20 @@
 	      "title_active" : "connected",
 	      "title_inactive" : "disconnected"
 	  },
-	  "heading" : "custom wifi module",
-	  "description" : "opens network manager applet",
+	  "heading" : "custom tor module",
+	  "description" : "displays if system is connected to transparent tor proxy and also opens tor browser",
 	  "attributes" : {
-	      "icons_default" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_one" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "icons_alt_two" : ["󰤯 ", "󰤟 ", "󰤥 ", "󰤨 "],
-	      "opens_app" : "nm-connection-editor"
+	      "icons_default" : [" ", " "],
+	      "icons_alt_one" : ["󰅛 ", "󰱓 "],
+	      "icons_alt_two" : [" "],
+	      "opens_app" : "tor-browser"
 	  }
 	},
 	"toggles" : {
 	    "is_clicked": "false"
 	},
 	"config" : {
-	    "custom/wifi": {
+	    "custom/tor_connected": {
 		"tooltip": false,
 		"format": "{}",
 		"return-type": "json",
@@ -3053,7 +2885,7 @@
 	      }
 	  },
 	"style" : {
-	    "id" : "custom-wifi",
+	    "id" : "custom-tor_connected",
 	    "office_css" : {
 		"padding-top" : "6px;",
 		"padding-bottom" : "6px;",
