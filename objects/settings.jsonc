@@ -14,17 +14,14 @@
         "roboto-mono": "false",
         "font_size": "8"
     },
-    "styles": {
-      
-    },
+    "styles": {},
     "layout": {
-      "office": {
-	"clock": "true"
-      },
-      "gamer": {
-	"ram": "true"
-      }
+        "office": {
+            "clock": "true"
+        },
+        "gamer": {
+            "ram": "true"
+        }
     },
-    "bar_toggle": "true",
-    ""
+    "bar_toggle": "true"
 }
