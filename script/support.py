@@ -1,5 +1,5 @@
 import json
-settings = "./settings.jsonc"
+settings = "/home/fruitsnacks/snack_bar/objects/settings.jsonc"
 
 
 def toggle(setting,sub_setting=None):
@@ -14,7 +14,7 @@ def toggle(setting,sub_setting=None):
     with open(settings,"w") as f:
          json.dump(file, f, indent=4)   
 
-def set(setting, sub_setting=None, new):
+def set(new, setting, sub_setting=None):
     with open(settings,"r") as f:
         file = json.loads(f.read())
 
@@ -25,4 +25,4 @@ def set(setting, sub_setting=None, new):
 
     with open(settings,"w") as f:
          json.dump(file, f, indent=4) 
-
+toggle("icons")

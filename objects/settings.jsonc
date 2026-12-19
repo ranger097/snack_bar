@@ -17,61 +17,59 @@
     "styles": {},
     "layout": {
         "office": {
-          "clock": "true",
-	  "music": "true",
-	  "notifications": "true",
-	  "date": "true",
-	  "workspaces": "true"
-	  "caffine": "true"
+            "clock": "true",
+            "music": "true",
+            "notifications": "true",
+            "date": "true",
+            "workspaces": "true",
+            "caffine": "true"
         },
         "gamer": {
-          "ram": "true",
-	  "gpu": "true",
-	  "wifi": "true",
-	  "bluetooth": "true",
-	  "touchgrass": "true",
-	  "favorites": "true"
+            "ram": "true",
+            "gpu": "true",
+            "wifi": "true",
+            "bluetooth": "true",
+            "touchgrass": "true",
+            "favorites": "true"
         },
-	"programmer": {
-	  "cpu": "true",
-	  "workspaces": "true",
-	  "favorites": "true",
-	  "temperature": "true",
-	  "last_script_runtime": "true",
-	  "drinkwater": "true"
-	},
-	"security": {
-	  "bluetooth": "true",
-	  "wifi": "true",
-	  "tor_connected": "true",
-	  "secure_boot": "true",
-	  "vpn": "true",
-	  "wipe_files": "true"
-	},
-	"network": {},
-	"fruitsnacks": {
-	  "clock": "true",
-	  "workspaces": "true"
-	},
-	"ranger097": {
-	  "battery": "true",
-	  "wifi": "true",
-	  "bluetooth": "true",
-	  "cpu": "true",
-	  "ram": "true",
-	  "volume": "true",
-	  "clock": "true"
-	},
-	"music": {
-	  "volume": "true",
-	  "music": "true",
-	  "favorites": "true",
-	  "custom_phrase": "true",
-	  "theme": "true"
-	},
-	"custom": {
-	  
-	}
+        "programmer": {
+            "cpu": "true",
+            "workspaces": "true",
+            "favorites": "true",
+            "temperature": "true",
+            "last_script_runtime": "true",
+            "drinkwater": "true"
+        },
+        "security": {
+            "bluetooth": "true",
+            "wifi": "true",
+            "tor_connected": "true",
+            "secure_boot": "true",
+            "vpn": "true",
+            "wipe_files": "true"
+        },
+        "network": {},
+        "fruitsnacks": {
+            "clock": "true",
+            "workspaces": "true"
+        },
+        "ranger097": {
+            "battery": "true",
+            "wifi": "true",
+            "bluetooth": "true",
+            "cpu": "true",
+            "ram": "true",
+            "volume": "true",
+            "clock": "true"
+        },
+        "music": {
+            "volume": "true",
+            "music": "true",
+            "favorites": "true",
+            "custom_phrase": "true",
+            "theme": "true"
+        },
+        "custom": {}
     },
     "bar_toggle": "true",
     "bar_height": "10",
