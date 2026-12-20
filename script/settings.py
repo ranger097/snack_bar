@@ -57,12 +57,14 @@ def settings(stdscr):
         stdscr.clear()
         banner_y = 5
         try:
-            if width >= 86 and height >= 13:
+            if height < 13:
+                banner_y = 2
+            if width >= 86 and height >= 10:
                     banner_x = int(width/2) - 43
                     for i, line in enumerate(banner_text):
                         stdscr.addstr(banner_y + i, banner_x, line)
                     stdscr.addstr(height, 4, "(q) to quit")
-            if 86 > width >= 46 and 13 > height >= 11:
+            if 86 > width >= 46 or 10 > height >= 8:
                 banner_x = int(width/2 - 24)
                 for i, line in enumerate(small_banner_text):
                     stdscr.addstr(banner_y + i, banner_x, line)
@@ -75,14 +77,11 @@ def settings(stdscr):
             if key == ord("q"):
                 break
             if key == ord("i"):
-                subprocess.Popen([
-                    "waybar", "-c", 
-                    os.path.expanduser("~/makindotfiles/waybar/this.jsonc"), "-s", 
-                    os.path.expanduser("~/makindotfiles/waybar/that.css")])
+                subprocess.Popen(["waybar", "-c", "../state/max.jsonc", "-s", "../style/max.css"])
             if key == ord("o"):
                 subprocess.Popen(["pkill", "waybar"])
             if key == ord("r"):
-                subprocess.Popen(["python3", os.path.expanduser("~/snack_bar/script/settings.py")])
+                subprocess.Popen(["python3", "../script/settings.py"])
         except curses.error:
             pass
             stdscr.clear()
