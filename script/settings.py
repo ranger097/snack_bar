@@ -8,6 +8,10 @@ import os
 import time
 from pathlib import Path
 
+"╭───────────────────────╮"
+"│   󱇥 Update Complete   │"
+"╰───────────────────────╯"
+
 banner = r'''
   █████████                                █████         █████  
  ███░░░░░███                              ░░███         ░░███                         
@@ -73,11 +77,11 @@ def settings(stdscr):
             key = stdscr.getch()
             if key == ord("q"):
                 break
-            if key == ord("i"):
-                subprocess.Popen([
-                    "waybar", "-c", 
-                    os.path.expanduser("~/makindotfiles/waybar/this.jsonc"), "-s", 
-                    os.path.expanduser("~/makindotfiles/waybar/that.css")])
+            #if key == ord("i"):
+            #    subprocess.Popen([
+            #        "waybar", "-c", 
+            #        os.path.expanduser("~/makindotfiles/waybar/this.jsonc"), "-s", 
+            #        os.path.expanduser("~/makindotfiles/waybar/that.css")])
             if key == ord("o"):
                 subprocess.Popen(["pkill", "waybar"])
             if key == ord("r"):

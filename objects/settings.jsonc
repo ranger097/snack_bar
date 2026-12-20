@@ -1,7 +1,7 @@
 {
-    "icons": "false",
+    "icons": true,
     "font": {
-        "maple-mono": "true",
+        "maple-mono": true,
         "victor-mono": "false",
         "jetbrains-mono": "false",
         "zed-mono": "false",

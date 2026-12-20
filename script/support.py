@@ -1,28 +1,21 @@
 import json
-settings = "/home/fruitsnacks/snack_bar/objects/settings.jsonc"
+import os
+import sys
+
+settings = os.path.expanduser("~/Projects/snack_bar/objects/settings.jsonc")
+if os.path.exists(settings) and len(sys.argv) > 1:
+    with open(settings, "r") as f:
+        data = json.load(f)
+       
+    if len(sys.argv) == 2:
+        key = sys.argv[1]
+        data[key] = not data[key]
+    if len(sys.argv) == 3:
+        key, value = sys.argv[1], sys.argv[2]
+        data[key][value] = not data[key][value]
+
+    with open(settings, "w") as f:
+        json.dump(data, f, indent=4)
 
 
-def toggle(setting,sub_setting=None):
-    with open(settings,"r") as f:
-        file = json.loads(f.read())
 
-    if sub_setting == None:
-        file[setting] = str(not file[setting]).lower()
-    else:
-        file[setting][sub_setting] = str(not file[setting][sub_setting]).lower()
-
-    with open(settings,"w") as f:
-         json.dump(file, f, indent=4)   
-
-def set(new, setting, sub_setting=None):
-    with open(settings,"r") as f:
-        file = json.loads(f.read())
-
-    if sub_setting == None:
-        file[setting] = new
-    else:
-        file[setting][sub_setting] = new
-
-    with open(settings,"w") as f:
-         json.dump(file, f, indent=4) 
-toggle("icons")
