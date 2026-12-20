@@ -51,20 +51,43 @@ def settings(stdscr):
     small_banner_text = small_banner.strip('\n').splitlines()
     error_banner_text = error_banner.strip('\n').splitlines()
     curses.use_default_colors()
-    while True:
-        time.sleep(.01)
+    settings_options = [
+    "(q) quit",
+    "(r) restart",
+    "(s) settings",
+    "(w) waybar toggle",
+    "(h) help",
+    "(d) docs"
+    ]
+    while True: 
         curses.curs_set(0)
         height, width = stdscr.getmaxyx()
         height -= 1
         width -= 1
-        stdscr.clear()
+        stdscr.erase()
         banner_y = 5
         try:
             if width >= 86 and height >= 13:
                     banner_x = int(width/2) - 43
                     for i, line in enumerate(banner_text):
                         stdscr.addstr(banner_y + i, banner_x, line)
-                    stdscr.addstr(height, 4, "(q) to quit")
+                    screen_padding = 0
+                    all_option_width = 0
+                    padding = 3
+                    for option in settings_options: 
+                        all_option_width += len(option) + padding
+                    all_option_width -= padding
+
+                    screen_padding = (width - all_option_width) // 2
+                    current_x = screen_padding
+                    for option in settings_options:  
+                        if option == settings_options[0] and len(option) + current_x < width: 
+                            stdscr.addstr(height, screen_padding, option)
+                            current_x += len(option) + padding 
+                        if option != settings_options[0] and len(option) + current_x < width:
+                            stdscr.addstr(height, current_x, option)
+                            current_x += len(option) + padding
+                        
             if 86 > width >= 46 and 13 > height >= 11:
                 banner_x = int(width/2 - 24)
                 for i, line in enumerate(small_banner_text):
@@ -85,10 +108,10 @@ def settings(stdscr):
             if key == ord("o"):
                 subprocess.Popen(["pkill", "waybar"])
             if key == ord("r"):
-                subprocess.Popen(["python3", os.path.expanduser("~/snack_bar/script/settings.py")])
+                subprocess.Popen(["python3", os.path.expanduser("../script/settings.py")])
         except curses.error:
             pass
-            stdscr.clear()
         stdscr.refresh()
+        time.sleep(.01)
 
 curses.wrapper(settings)
